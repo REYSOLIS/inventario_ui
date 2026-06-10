@@ -1,0 +1,27 @@
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  background: #f5f7fa;
+}
+
+.card {
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+}
+
+.form {
+  display: grid;
+  gap: 16px;
+}
+
+mat-form-field {
+  width: 100%;
+}
+
+.btn {
+  margin-top: 10px;
+  height: 45px;
+  font-weight: 600;
+}

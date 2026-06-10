@@ -1,0 +1,70 @@
+.login-container {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(
+    135deg,
+    #00695c,
+    #00897b,
+    #26a69a
+  );
+}
+
+.login-card {
+
+  width: 420px;
+
+  padding: 16px;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,.15);
+
+}
+
+mat-card-header {
+
+  justify-content: center;
+
+  text-align: center;
+
+  margin-bottom: 24px;
+}
+
+mat-card-title {
+
+  font-size: 28px;
+  font-weight: 600;
+}
+
+mat-card-subtitle {
+
+  margin-top: 8px;
+}
+
+form {
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+mat-form-field {
+
+  width: 100%;
+}
+
+button {
+
+  height: 48px;
+}
+
+mat-spinner {
+
+  margin: auto;
+}

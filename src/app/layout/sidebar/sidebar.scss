@@ -1,0 +1,17 @@
+.sidebar {
+  width: 240px;
+  height: 100%;
+  padding-top: 16px;
+}
+
+a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.active-link {
+  background-color: rgba(0, 105, 92, 0.15);
+  border-left: 4px solid #00695c;
+  font-weight: 600;
+}
